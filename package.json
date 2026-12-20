@@ -4,7 +4,7 @@
 	"description": "Anime-style prompt-cache TTL countdown widget for pi (Anthropic 5min five-phase + DeepSeek 12h macro + local/self-hosted ∞ mode)",
 	"type": "module",
 	"main": "index.ts",
-	"license": "MIT",
+	"license": "SEE LICENSE IN LICENSE",
 	"files": [
 		"index.ts",
 		"preview.mjs",
